@@ -3,145 +3,182 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Consorcio CASA PERÚ | Constructora e inmobiliaria — Sitio en construcción</title>
-<meta name="description" content="Consorcio CASA PERÚ, constructora e inmobiliaria en Puno. Más viviendas, para más peruanos. Nuestro sitio web está en construcción.">
+<title>Consorcio CASA PERÚ | Constructora — Sitio en construcción</title>
+<meta name="description" content="Consorcio CASA PERÚ, constructora e inmobiliaria en Puno. Nuestro sitio web está en construcción.">
 <meta property="og:title" content="Consorcio CASA PERÚ — Constructora e inmobiliaria">
-<meta property="og:description" content="Estamos construyendo nuestro nuevo sitio web. Muy pronto.">
+<meta property="og:description" content="Sitio en construcción. Muy pronto.">
 <meta property="og:image" content="logo-oficial.png">
-<meta name="theme-color" content="#E31E24">
+<meta name="theme-color" content="#ED1C24">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,800;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --rojo:#E31E24; --rojo-osc:#B5121A; --amarillo:#FFC20E; --negro:#1C1C1C;
-    --gris:#5F6368; --claro:#F5F5F3; --blanco:#FFFFFF; --linea:#E3E3E0;
-  }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Poppins,"Segoe UI",Arial,sans-serif;color:var(--negro);background:var(--claro);min-height:100vh;display:flex;flex-direction:column}
-  .cinta{height:16px;background:repeating-linear-gradient(-45deg,var(--amarillo) 0 18px,var(--negro) 18px 36px)}
-  .top{background:var(--rojo);color:#fff;font-size:13px;padding:8px 20px;text-align:center;letter-spacing:.04em}
-
-  .hero{position:relative;background:var(--rojo);color:#fff;overflow:hidden}
-  /* cuadrícula de plano */
-  .hero::before{content:"";position:absolute;inset:0;background-image:
-    linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);
-    background-size:32px 32px}
-  .hero-in{position:relative;max-width:1100px;margin:0 auto;padding:48px 20px 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-  .logo{width:100%;max-width:560px;height:auto;display:block}
-  .eti{display:inline-block;margin-top:28px;background:var(--amarillo);color:var(--negro);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:2px}
-  h1{margin-top:14px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:800}
-  .lead{margin-top:14px;max-width:560px;font-size:clamp(15px,1.8vw,17px);line-height:1.6;color:rgba(255,255,255,.9)}
-
-  /* grúa animada */
-  .grua{width:100%;max-width:360px;justify-self:center}
-  .grua .gancho{animation:sube 4s ease-in-out infinite;transform-box:fill-box}
-  @keyframes sube{0%,100%{transform:translateY(0)}50%{transform:translateY(-38px)}}
-  .grua .bloque{animation:aparece 4s ease-in-out infinite}
-  @keyframes aparece{0%,20%{opacity:0}35%,100%{opacity:1}}
-
-  .avance{max-width:1100px;margin:-26px auto 0;padding:0 20px;position:relative}
-  .caja{background:var(--blanco);border:1px solid var(--linea);border-top:4px solid var(--amarillo);border-radius:3px;padding:22px 24px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
-  .caja-h{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:14px}
-  .caja-h b{color:var(--rojo)}
-  .barra{margin-top:10px;height:12px;background:#EDEDEA;border-radius:2px;overflow:hidden}
-  .barra i{display:block;height:100%;width:70%;background:repeating-linear-gradient(-45deg,var(--rojo) 0 12px,var(--rojo-osc) 12px 24px);animation:carga 2.2s ease-out}
-  @keyframes carga{from{width:0}}
-
-  .lineas{max-width:1100px;margin:34px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .linea{background:var(--blanco);border:1px solid var(--linea);border-radius:3px;padding:20px}
-  .linea svg{width:34px;height:34px;color:var(--rojo)}
-  .linea h3{margin-top:10px;font-size:17px;font-weight:800}
-  .linea p{margin-top:6px;font-size:14px;line-height:1.55;color:var(--gris)}
-
-  .contacto{max-width:1100px;margin:34px auto 48px;padding:0 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
-  .contacto p{font-size:15px;color:var(--gris)}
-  .contacto p strong{color:var(--negro)}
-  .btn{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;font-weight:600;text-decoration:none;padding:12px 18px;border-radius:3px}
-  .btn:hover{background:#1EBE5A}
-
-  footer{margin-top:auto;background:var(--negro);color:#BDBDBD;font-size:13px;text-align:center;padding:18px 20px}
-  footer strong{color:#fff}
-
-  @media (max-width:820px){
-    .hero-in{grid-template-columns:1fr;padding:32px 16px 52px;gap:24px}
-    .grua{max-width:220px;order:-1}
-    .lineas{grid-template-columns:1fr}
-    .avance,.lineas,.contacto{padding:0 16px}
+  html,body{height:100%}
+  body{
+    background:#ED1C24; color:#fff;
+    font-family:Poppins,Arial,sans-serif;
+    min-height:100vh; display:flex; flex-direction:column; align-items:center;
+    overflow-x:hidden;
   }
-  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  main{flex:1;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:10px}
+  .logo{display:block;width:min(460px,86vw);height:auto;margin-top:clamp(20px,5vh,48px)}
+  .obra{width:min(760px,96vw);height:auto;display:block;margin-top:clamp(8px,3vh,28px)}
+  .aviso{
+    margin-top:clamp(10px,2.5vh,22px);
+    font-weight:700; font-size:clamp(15px,2.4vw,20px);
+    letter-spacing:.22em; text-transform:uppercase;
+  }
+  .pie{
+    margin-top:auto; width:100%;
+    display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:8px 26px;
+    padding:22px 16px 26px; font-weight:500; font-size:14px;
+  }
+  .pie a{color:#fff;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.5)}
+  .pie a:hover{border-color:#fff}
 </style>
 </head>
 <body>
-  <div class="cinta" aria-hidden="true"></div>
-  <div class="top">Constructora e inmobiliaria · Puno, Perú</div>
+<main>
+  <img class="logo" src="logo-oficial.png" alt="Consorcio CASAPERU — Más viviendas, para más peruanos">
 
-  <section class="hero">
-    <div class="hero-in">
-      <div>
-        <img class="logo" src="logo-oficial.png" alt="Consorcio CASAPERU — Más viviendas, para más peruanos">
-        <span class="eti">Obra en ejecución</span>
-        <h1>Estamos construyendo<br>nuestra nueva web</h1>
-        <p class="lead">Muy pronto podrás conocer aquí nuestros proyectos de vivienda, lotes y obras en Puno. Mientras tanto, escríbenos y te atendemos.</p>
-      </div>
+  <svg class="obra" viewBox="0 0 640 400" role="img" aria-label="Grúa levantando un edificio">
+    <g fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="square">
+      <!-- suelo -->
+      <path d="M10 380H630"/>
+      <!-- torre -->
+      <path d="M118 380V70M142 380V70"/>
+      <path d="M118 380L142 350L118 320L142 290L118 260L142 230L118 200L142 170L118 140L142 110L118 80"/>
+      <!-- cabina y mástil -->
+      <path d="M130 70V28"/>
+      <rect x="144" y="74" width="22" height="18"/>
+      <!-- pluma -->
+      <path d="M40 58H610M40 70H610"/>
+      <path d="M160 70L176 58L192 70L208 58L224 70L240 58L256 70L272 58L288 70L304 58L320 70L336 58L352 70L368 58L384 70L400 58L416 70L432 58L448 70L464 58L480 70L496 58L512 70L528 58L544 70L560 58L576 70L592 58L608 70"/>
+      <!-- tirantes -->
+      <path d="M130 28L40 58M130 28L470 58"/>
+      <!-- base -->
+      <path d="M96 380V366H164V380"/>
+    </g>
+    <!-- contrapeso -->
+    <rect x="44" y="72" width="44" height="22" fill="#fff"/>
 
-      <svg class="grua" viewBox="0 0 240 260" aria-hidden="true">
-        <g fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round">
-          <path d="M60 250V40M84 250V40M60 40H84"/>
-          <path d="M60 70L84 90M84 70L60 90M60 110L84 130M84 110L60 130M60 150L84 170M84 150L60 170M60 190L84 210M84 190L60 210"/>
-          <path d="M20 40H232M20 40L72 10L232 40M72 10V40"/>
-          <path d="M108 40L120 26L132 40M156 40L168 26L180 40"/>
+    <!-- carro + cable + gancho + bloque (los mueve el script) -->
+    <g id="carro">
+      <rect x="-12" y="70" width="24" height="7" fill="#fff"/>
+      <line id="cable" x1="0" y1="77" x2="0" y2="120" stroke="#fff" stroke-width="2"/>
+      <g id="gancho" transform="translate(0,120)">
+        <path d="M-7 0H7L0 8Z" fill="#fff"/>
+        <path d="M0 8V12M-50 18L0 10L50 18" stroke="#fff" stroke-width="2" fill="none"/>
+        <g id="carga" opacity="0">
+          <rect x="-60" y="18" width="120" height="36" fill="none" stroke="#fff" stroke-width="3"/><rect x="-48" y="27" width="16" height="16" fill="#fff"/><rect x="-22" y="27" width="16" height="16" fill="#fff"/><rect x="4" y="27" width="16" height="16" fill="#fff"/><rect x="30" y="27" width="16" height="16" fill="#fff"/>
         </g>
-        <rect x="18" y="42" width="30" height="16" fill="#FFC20E"/>
-        <rect x="40" y="244" width="64" height="10" fill="#fff"/>
-        <g class="gancho">
-          <path d="M200 40V150" stroke="#fff" stroke-width="2"/>
-          <path d="M194 150h12l-6 8z" fill="#FFC20E"/>
-          <rect class="bloque" x="180" y="160" width="40" height="26" fill="#FFC20E" stroke="#1C1C1C" stroke-width="2"/>
-        </g>
-        <g fill="#fff" opacity=".9">
-          <rect x="140" y="214" width="40" height="40"/><rect x="184" y="214" width="40" height="40"/><rect x="140" y="194" width="40" height="18" opacity=".6"/>
-        </g>
-      </svg>
-    </div>
-  </section>
+      </g>
+    </g>
 
-  <div class="avance">
-    <div class="caja">
-      <div class="caja-h"><span>Avance de obra del sitio web</span><b>70%</b></div>
-      <div class="barra"><i></i></div>
-    </div>
+    <!-- acopio de módulos -->
+    <g><rect x="176" y="344" width="120" height="36" fill="none" stroke="#fff" stroke-width="3"/><rect x="188" y="353" width="16" height="16" fill="#fff"/><rect x="214" y="353" width="16" height="16" fill="#fff"/><rect x="240" y="353" width="16" height="16" fill="#fff"/><rect x="266" y="353" width="16" height="16" fill="#fff"/></g>
+    <g id="tope"><rect x="176" y="308" width="120" height="36" fill="none" stroke="#fff" stroke-width="3"/><rect x="188" y="317" width="16" height="16" fill="#fff"/><rect x="214" y="317" width="16" height="16" fill="#fff"/><rect x="240" y="317" width="16" height="16" fill="#fff"/><rect x="266" y="317" width="16" height="16" fill="#fff"/></g>
+
+    <!-- edificio: un grupo por piso, de abajo arriba -->
+    <g id="edificio"></g>
+  </svg>
+
+  <p class="aviso">Página en construcción</p>
+</main>
+
+  <div class="pie">
+    <span>Jr. Tacna 440, Puno</span>
+    <a href="https://wa.me/51980404142" target="_blank" rel="noopener">WhatsApp 980 404 142</a>
   </div>
 
-  <section class="lineas">
-    <article class="linea">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11L12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
-      <h3>Construcción de viviendas</h3>
-      <p>Diseñamos y construimos tu casa con supervisión técnica en cada etapa.</p>
-    </article>
-    <article class="linea">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-5h6v5M9 11h.01M15 11h.01"/></svg>
-      <h3>Proyectos inmobiliarios</h3>
-      <p>Desarrollamos proyectos residenciales pensados para las familias de la región.</p>
-    </article>
-    <article class="linea">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 3h18v18H3z"/><path d="M3 12h18M12 3v18"/></svg>
-      <h3>Venta de lotes</h3>
-      <p>Lotes con servicios básicos, cerca de la ciudad y con facilidades de pago.</p>
-    </article>
-  </section>
+<script>
+(function(){
+  var NS = 'http://www.w3.org/2000/svg';
+  var PISOS = 7, ALTO = 36, ANCHO = 120, X_EDIF = 470, SUELO = 380;
+  var X_ACOPIO = 236, Y_ARRIBA = 110;
+  var edif = document.getElementById('edificio');
+  var carro = document.getElementById('carro');
+  var cable = document.getElementById('cable');
+  var gancho = document.getElementById('gancho');
+  var carga = document.getElementById('carga');
+  var tope = document.getElementById('tope');
 
-  <section class="contacto">
-    <p><strong>Oficina:</strong> Jr. Tacna 440, Puno</p>
-    <a class="btn" href="https://wa.me/51980404142?text=Hola%2C%20quisiera%20informaci%C3%B3n%20de%20CASA%20PER%C3%9A" target="_blank" rel="noopener">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.9-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
-      WhatsApp 980 404 142
-    </a>
-  </section>
+  // construir los pisos (ocultos)
+  var pisos = [];
+  for (var i = 0; i < PISOS; i++) {
+    var g = document.createElementNS(NS, 'g');
+    var y = SUELO - ALTO * (i + 1);
+    var html = '<rect x="' + (X_EDIF - ANCHO/2) + '" y="' + y + '" width="' + ANCHO + '" height="' + ALTO + '" fill="none" stroke="#fff" stroke-width="3"/>';
+    for (var v = 0; v < 4; v++) {
+      var vx = X_EDIF - ANCHO/2 + 12 + v * 26;
+      if (i === 0 && v === 1) { // puerta en planta baja
+        html += '<rect x="' + vx + '" y="' + (y + 10) + '" width="18" height="' + (ALTO - 10) + '" fill="#fff"/>';
+      } else {
+        html += '<rect x="' + vx + '" y="' + (y + 9) + '" width="16" height="16" fill="#fff"/>';
+      }
+    }
+    g.innerHTML = html;
+    g.setAttribute('opacity', '0');
+    edif.appendChild(g);
+    pisos.push(g);
+  }
 
-  <footer>© <span id="anio">2026</span> <strong>Consorcio CASA PERÚ</strong> · casaperuconstructora.com</footer>
-  <div class="cinta" aria-hidden="true"></div>
-<script>document.getElementById('anio').textContent=new Date().getFullYear();</script>
+  var estado = { x: X_ACOPIO, h: Y_ARRIBA };
+  function pintar(){
+    carro.setAttribute('transform', 'translate(' + estado.x + ',0)');
+    cable.setAttribute('y2', estado.h);
+    gancho.setAttribute('transform', 'translate(0,' + estado.h + ')');
+  }
+  function suave(t){ return t < .5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2) / 2; }
+  function mover(prop, destino, ms){
+    return new Promise(function(listo){
+      var desde = estado[prop], t0 = null;
+      function paso(ts){
+        if (t0 === null) t0 = ts;
+        var t = Math.min(1, (ts - t0) / ms);
+        estado[prop] = desde + (destino - desde) * suave(t);
+        pintar();
+        t < 1 ? requestAnimationFrame(paso) : listo();
+      }
+      requestAnimationFrame(paso);
+    });
+  }
+  function espera(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+
+  // el gancho cuelga la carga 18 px por debajo: el fondo del módulo queda en h + 54
+  var Y_TOMA = 308 - 18;   // módulo superior de la pila
+
+  async function ciclo(){
+    for (var i = 0; i < PISOS; i++) {
+      await mover('x', X_ACOPIO, 1100);
+      await mover('h', Y_TOMA, 900);
+      tope.setAttribute('opacity', '0'); carga.setAttribute('opacity', '1');
+      await espera(250);
+      await mover('h', Y_ARRIBA, 900);
+      await mover('x', X_EDIF, 1500);
+      await mover('h', SUELO - ALTO * i - 54, 1000);
+      carga.setAttribute('opacity', '0');
+      pisos[i].setAttribute('opacity', '1');
+      tope.setAttribute('opacity', '1');
+      await espera(200);
+      await mover('h', Y_ARRIBA, 800);
+    }
+    await mover('x', X_ACOPIO, 1400);
+    await espera(2200);
+    pisos.forEach(function(p){ p.setAttribute('opacity', '0'); });
+    await espera(500);
+    ciclo();
+  }
+
+  pintar();
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    pisos.forEach(function(p){ p.setAttribute('opacity', '1'); });
+  } else {
+    ciclo();
+  }
+})();
+</script>
 </body>
 </html>

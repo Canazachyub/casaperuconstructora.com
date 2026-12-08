@@ -42,7 +42,9 @@
   }
   .mensaje{font-weight:600;font-size:clamp(20px,2.6vw,30px);line-height:1.2;letter-spacing:-.01em;max-width:22em}
   .mensaje span{display:block;font-weight:400;opacity:.85;margin-top:6px;font-size:.72em}
-  address{font-style:normal;text-align:right;font-size:14px;line-height:1.65;opacity:.92}
+  address{font-style:normal;text-align:right;font-size:clamp(16px,1.25vw,18px);font-weight:500;line-height:1.6;color:#fff;
+    margin-right:84px;text-shadow:0 1px 2px rgba(120,0,0,.25)}
+  address b{font-weight:700}
   address a{color:#fff;text-decoration:none;border-bottom:1px solid transparent}
   address a:hover{border-color:#fff}
   .web{display:inline-block;margin-top:6px;font-weight:600}
@@ -50,7 +52,16 @@
     background:#fff;color:#ED1C24!important;border:0!important;transition:transform .2s ease}
   .tiktok:hover{transform:translateY(-2px)}
   .tiktok svg{width:18px;height:18px}
-  @media (max-width:600px){ address{text-align:left} }
+  .tiktok{font-size:15px}
+  /* boton flotante de WhatsApp */
+  .wsp{position:fixed;right:clamp(16px,3vw,32px);bottom:clamp(16px,3vw,32px);z-index:10;
+    width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;
+    box-shadow:0 8px 24px rgba(0,0,0,.28);transition:transform .2s ease;animation:entra .8s ease 1.2s both}
+  .wsp:hover{transform:scale(1.08)}
+  .wsp svg{width:32px;height:32px}
+  .wsp::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:onda 2.2s ease-out 2s infinite}
+  @keyframes onda{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+  @media (max-width:600px){ address{text-align:left;margin-right:0} .pie{padding-bottom:72px} }
   @media (prefers-reduced-motion:reduce){*{animation:none!important} .pieza{clip-path:none!important;opacity:1!important;transform:none!important}}
 </style>
 </head>
@@ -74,11 +85,15 @@
       Oficina Región Puno · Jr. Tacna Nº 440<br>
       Cercado, Puno – Perú<br>
       Telf. <a href="tel:+5151625006">(051) 625006</a> · Cel. <a href="tel:+51967522295">967 522 295</a><br>
+      WhatsApp <a href="https://wa.me/51940101091" target="_blank" rel="noopener"><b>940 101 091</b></a><br>
       <a class="web" href="https://casaperuconstructora.com">casaperuconstructora.com</a><br>
       <a class="tiktok" href="https://www.tiktok.com/@casa.peru.constructora" target="_blank" rel="noopener" aria-label="TikTok de CASA PERÚ">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
         @casa.peru.constructora</a>
     </address>
   </div>
+  <a class="wsp" href="https://wa.me/51940101091" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp al 940 101 091">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2zm5.82 14.08c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.12.07-1.8-.11-.42-.13-.95-.31-1.63-.6-2.87-1.24-4.74-4.13-4.89-4.32-.14-.19-1.17-1.56-1.17-2.97s.74-2.1 1-2.39c.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.21.55.33.07.12.07.69-.17 1.36z"/></svg>
+  </a>
 </body>
 </html>
